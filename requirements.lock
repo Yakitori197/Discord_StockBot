@@ -1,5 +1,5 @@
 aiohappyeyeballs==2.7.1
-aiohttp==3.14.1
+aiohttp==3.14.5
 aiosignal==1.4.0
 aiosqlite==0.22.1
 anyio==4.14.2
@@ -8,7 +8,7 @@ attrs==26.1.0
 audioop-lts==0.2.2
 beautifulsoup4==4.15.0
 blinker==1.9.0
-certifi==2026.6.17
+certifi==2026.11.20
 cffi==2.1.0
 charset-normalizer==3.4.9
 click==8.4.2
@@ -27,7 +27,7 @@ Jinja2==3.1.6
 markdown-it-py==4.2.0
 MarkupSafe==3.0.3
 mdurl==0.1.2
-multidict==6.7.1
+multidict==6.9.1
 multitasking==0.0.13
 numpy==2.5.1
 pandas==3.0.3
@@ -42,12 +42,12 @@ pytz==2026.2
 requests==2.34.2
 rich==15.0.0
 six==1.17.0
-soupsieve==2.8.4
+soupsieve==4.1.4
 typing_extensions==4.16.0
 tzdata==2026.3
-urllib3==2.7.0
+urllib3==2.8.0
 websockets==16.1
-Werkzeug==3.1.8
-yarl==1.24.2
+Werkzeug==3.1.9
+yarl==1.25.1
 yfinance==0.2.66
 yolab-quote @ git+https://github.com/Yakitori197/yolab-quote.git@v0.1.1
